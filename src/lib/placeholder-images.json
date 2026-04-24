@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "album_1",
+      "description": "Vacances en famille à la plage, été dernier.",
+      "imageUrl": "https://picsum.photos/seed/fam1/600/400",
+      "imageHint": "family beach"
+    },
+    {
+      "id": "album_2",
+      "description": "Noël tous ensemble autour du sapin.",
+      "imageUrl": "https://picsum.photos/seed/fam2/600/400",
+      "imageHint": "family christmas"
+    },
+    {
+      "id": "album_3",
+      "description": "Randonnée en montagne pendant les vacances d'automne.",
+      "imageUrl": "https://picsum.photos/seed/fam3/600/400",
+      "imageHint": "family hiking"
+    },
+    {
+      "id": "album_4",
+      "description": "L'anniversaire de grand-père Jean.",
+      "imageUrl": "https://picsum.photos/seed/fam4/600/400",
+      "imageHint": "birthday party"
+    },
+    {
+      "id": "album_5",
+      "description": "Pique-nique au parc par une belle journée de printemps.",
+      "imageUrl": "https://picsum.photos/seed/fam5/600/400",
+      "imageHint": "family picnic"
+    },
+    {
+      "id": "album_6",
+      "description": "Les enfants qui jouent dans le jardin.",
+      "imageUrl": "https://picsum.photos/seed/fam6/600/400",
+      "imageHint": "children playing"
+    },
+    {
+      "id": "album_7",
+      "description": "Le mariage de Tonton Paul et Tata Claire.",
+      "imageUrl": "https://picsum.photos/seed/fam7/600/400",
+      "imageHint": "family wedding"
+    },
+    {
+      "id": "album_8",
+      "description": "Visite au zoo, les enfants étaient fascinés.",
+      "imageUrl": "https://picsum.photos/seed/fam8/600/400",
+      "imageHint": "family zoo"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+    "name": "FamilyConnect",
+    "description": "A familial app to help you connect with your family.",
+    "meta": {
+        "requiredExtensions": {
+            "codexEditor": "0.25.0"
+        },
+        "validationCount": 1,
+        "validationCountAudio": 1,
+        "generator": {
+            "userName": "",
+            "userEmail": ""
+        },
+        "abbreviation": ""
+    },
+    "edits": [
+        {
+            "editMap": [
+                "meta",
+                "generator"
+            ],
+            "value": {
+                "userName": "",
+                "userEmail": ""
+            },
+            "timestamp": 1777027165735,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "meta",
+                "validationCount"
+            ],
+            "value": 1,
+            "timestamp": 1777027165735,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "meta",
+                "validationCountAudio"
+            ],
+            "value": 1,
+            "timestamp": 1777027165735,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "meta",
+                "abbreviation"
+            ],
+            "value": "",
+            "timestamp": 1777027165735,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "languages"
+            ],
+            "value": [
+                null,
+                null
+            ],
+            "timestamp": 1777027165736,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "spellcheckIsEnabled"
+            ],
+            "value": false,
+            "timestamp": 1777027165736,
+            "type": "user-edit",
+            "author": "unknown"
+        }
+    ],
+    "languages": [
+        null,
+        null
+    ],
+    "spellcheckIsEnabled": false
+}
